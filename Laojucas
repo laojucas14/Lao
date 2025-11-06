@@ -1,0 +1,29 @@
+import java.util.Scanner;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+
+    // Referência da class Scanner
+        Scanner input = new Scanner(System.in);
+    //Entradas
+        System.out.print("Informe o valor do produto: ");
+        Double valorProduto = input.nextDouble();
+        System.out.print("Informe a percentual de desconto: ");
+        Integer porcentagem = input.nextInt();
+    //Processamento
+        Double valorDesconto = ( valorProduto / 100) * porcentagem;
+        Double valorfinal = valorProduto - valorDesconto;
+// Saidas
+        System.out.println("-------------------------------------");
+                System.out.println("Dados da Vends");
+        System.out.println("--------------------------------------");
+        System.out.printf("Valor do produto: R$ %.2f\n", valorProduto);
+        System.out.printf("Desconto: %d \n", porcentagem);
+        System.out.printf("Valor do Desconto: R$ %.2f\n", valorDesconto);
+        System.out.printf("Valor Final: R$ 5.24 \n", valorfinal);
+
+
+    }
+}
